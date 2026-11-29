@@ -15,21 +15,21 @@ class NewSourceTests(unittest.TestCase):
         self.assertEqual(result[0]['author_link'], 'https://github.com/user')
 
     @patch('collect.get')
-    def test_gaia_filters_platform_and_hidden(self, get):
+    def test_ddededodediamante_filters_platform_and_hidden(self, get):
         get.return_value = json.dumps([
             {'id': 'valid', 'name': 'Valid', 'canBeUsedOn': {'tw': True}},
             {'id': 'penguin', 'name': 'Penguin', 'canBeUsedOn': {'tw': False}},
             {'id': 'hidden', 'name': 'Hidden', 'hidden': True, 'canBeUsedOn': {'tw': True}},
         ])
-        result = collect.fetch_gaia()
+        result = collect.fetch_ddededodediamante()
         self.assertEqual([r['name'] for r in result], ['Valid'])
         self.assertTrue(result[0]['url'].endswith('/code/valid.js'))
 
     @patch('collect.get')
-    def test_gaia_rejects_invalid_paths(self, get):
+    def test_ddededodediamante_rejects_invalid_paths(self, get):
         get.return_value = json.dumps([{'id': '../bad', 'name': 'Bad', 'canBeUsedOn': {'tw': True}}])
         with self.assertRaises(ValueError):
-            collect.fetch_gaia()
+            collect.fetch_ddededodediamante()
 
 
 if __name__ == '__main__':

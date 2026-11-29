@@ -404,9 +404,9 @@ def fetch_electramod():
     return records
 
 
-# --------------------------------------------- Gaia's Gallery (TurboWarp entries)
-def fetch_gaia():
-    base = "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/"
+# --------------------------------------------- ddededodediamante's Gallery (TurboWarp entries)
+def fetch_ddededodediamante():
+    base = "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/"
     entries = json.loads(get(base + "extensions.json"))
     records = []
     for entry in entries:
@@ -415,15 +415,15 @@ def fetch_gaia():
             continue
         ident = entry.get('id')
         if not isinstance(ident, str) or not re.fullmatch(r'[A-Za-z0-9_-]+', ident) or not entry.get('name'):
-            raise ValueError('Некорректная запись Gaia Gallery')
+            raise ValueError('Некорректная запись ddededodediamante Gallery')
         ext = entry.get('imgFormat', 'svg')
         if ext not in ('svg', 'png', 'jpg', 'jpeg', 'webp'):
-            raise ValueError('Некорректный формат изображения Gaia Gallery')
+            raise ValueError('Некорректный формат изображения ddededodediamante Gallery')
         records.append({
             'name': entry['name'], 'description': entry.get('description'),
             'url': base + 'code/' + ident + '.js',
             'image': base + 'thumbnail/' + ident + '.' + ext,
-            'tags': entry.get('tags'), 'source': 'gaia',
+            'tags': entry.get('tags'), 'source': 'ddededodediamante',
         })
     return records
 
@@ -442,7 +442,7 @@ SOURCES = [
     ("scrandled", "scrandled", "https://scrandled.vercel.app/", fetch_scrandled, False),
     ("crispstrobe", "CrispStrobe", "https://crispstrobe.github.io/extensions/", fetch_crispstrobe, False),
     ("electramod", "ElectraMod Extra Extensions", "https://electramod-extensions-gallery.vercel.app/", fetch_electramod, False),
-    ("gaia", "Gaia’s Gallery", "https://github.com/gaiawindwave90/gaias-gallery", fetch_gaia, False),
+    ("ddededodediamante", "ddededodediamante’s Gallery", "https://github.com/ddededodediamante/dde-ext-gallery", fetch_ddededodediamante, False),
 ]
 
 
