@@ -20550,7 +20550,7 @@
    "name": "Sprite Controller",
    "description": "Control or send events to sprites.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/spriteController.svg",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/spriteController.svg",
    "categories": [
     "Окно и интерфейс",
     "Скрипты и данные"
@@ -20559,12 +20559,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/spriteController.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/spriteController.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/spriteController.svg",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/spriteController.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/spriteController.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/spriteController.svg",
      "description": "Control or send events to sprites.",
      "author": null,
      "author_link": null,
@@ -20582,7 +20582,7 @@
    "name": "Sweet Alerts",
    "description": "Display customizable alerts and popups.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/sweetAlert2.svg",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/sweetAlert2.svg",
    "categories": [
     "Прочее"
    ],
@@ -20590,12 +20590,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/sweetAlert2.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/sweetAlert2.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/sweetAlert2.svg",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/sweetAlert2.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/sweetAlert2.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/sweetAlert2.svg",
      "description": "Display customizable alerts and popups.",
      "author": null,
      "author_link": null,
@@ -20613,7 +20613,7 @@
    "name": "String Mutilation",
    "description": "Modify a string in various ways.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/stringMutilation.png",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/stringMutilation.png",
    "categories": [
     "Текст и шрифты",
     "Математика и логика"
@@ -20622,12 +20622,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/stringMutilation.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/stringMutilation.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/stringMutilation.png",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/stringMutilation.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/stringMutilation.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/stringMutilation.png",
      "description": "Modify a string in various ways.",
      "author": null,
      "author_link": null,
@@ -20645,7 +20645,7 @@
    "name": "Measurement Format",
    "description": "Convert and format units.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/measurementFormat.svg",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/measurementFormat.svg",
    "categories": [
     "Прочее"
    ],
@@ -20653,12 +20653,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/measurementFormat.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/measurementFormat.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/measurementFormat.svg",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/measurementFormat.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/measurementFormat.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/measurementFormat.svg",
      "description": "Convert and format units.",
      "author": null,
      "author_link": null,
@@ -20676,7 +20676,7 @@
    "name": "Speech Synthesis",
    "description": "Play and customize TTS audio.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/speechSynthesis.svg",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/speechSynthesis.svg",
    "categories": [
     "Звук и видео"
    ],
@@ -20684,12 +20684,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/speechSynthesis.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/speechSynthesis.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/speechSynthesis.svg",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/speechSynthesis.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/speechSynthesis.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/speechSynthesis.svg",
      "description": "Play and customize TTS audio.",
      "author": null,
      "author_link": null,
@@ -20707,7 +20707,7 @@
    "name": "Nasa Media Search",
    "description": "Search for images on Nasa's public database.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/nasaMediaSearch.svg",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/nasaMediaSearch.svg",
    "categories": [
     "Сеть и онлайн",
     "Математика и логика"
@@ -20716,12 +20716,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/nasaMediaSearch.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/nasaMediaSearch.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/nasaMediaSearch.svg",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/nasaMediaSearch.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/nasaMediaSearch.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/nasaMediaSearch.svg",
      "description": "Search for images on Nasa's public database.",
      "author": null,
      "author_link": null,
@@ -20739,7 +20739,7 @@
    "name": "Potato Extension",
    "description": "yummy potatoes 🥔",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/potatoExtension.svg",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/potatoExtension.svg",
    "categories": [
     "Прочее"
    ],
@@ -20747,12 +20747,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/potatoExtension.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/potatoExtension.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/potatoExtension.svg",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/potatoExtension.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/potatoExtension.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/potatoExtension.svg",
      "description": "yummy potatoes 🥔",
      "author": null,
      "author_link": null,
@@ -20769,7 +20769,7 @@
    "name": "Poop Extension",
    "description": "The best poop ever!",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/poopExtension.svg",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/poopExtension.svg",
    "categories": [
     "Прочее"
    ],
@@ -20777,12 +20777,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/poopExtension.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/poopExtension.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/poopExtension.svg",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/poopExtension.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/poopExtension.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/poopExtension.svg",
      "description": "The best poop ever!",
      "author": null,
      "author_link": null,
@@ -20799,7 +20799,7 @@
    "name": "Subway Surfers",
    "description": "Watch Subway Surfers while you're coding. Multitask!",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/subwaySurfers.png",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/subwaySurfers.png",
    "categories": [
     "Прочее"
    ],
@@ -20807,12 +20807,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/subwaySurfers.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/subwaySurfers.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/subwaySurfers.png",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/subwaySurfers.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/subwaySurfers.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/subwaySurfers.png",
      "description": "Watch Subway Surfers while you're coding. Multitask!",
      "author": null,
      "author_link": null,
@@ -20830,7 +20830,7 @@
    "name": "Posenet2Scratch",
    "description": "Detect human poses fast using a webcam.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/posenet2scratch.png",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/posenet2scratch.png",
    "categories": [
     "Устройство и датчики",
     "Математика и логика"
@@ -20839,12 +20839,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/posenet2scratch.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/posenet2scratch.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/posenet2scratch.png",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/posenet2scratch.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/posenet2scratch.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/posenet2scratch.png",
      "description": "Detect human poses fast using a webcam.",
      "author": null,
      "author_link": null,
@@ -20862,7 +20862,7 @@
    "name": "Facemesh2Scratch",
    "description": "Get human faces as meshes using a webcam.",
    "author": null,
-   "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/facemesh2scratch.png",
+   "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/facemesh2scratch.png",
    "categories": [
     "Устройство и датчики",
     "Математика и логика"
@@ -20871,12 +20871,12 @@
    "all_deprecated": false,
    "variants": [
     {
-     "source": "gaia",
-     "source_label": "Gaia’s Gallery",
+     "source": "ddededodediamante",
+     "source_label": "ddededodediamante’s Gallery",
      "source_emoji": "🐈",
-     "url": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/facemesh2scratch.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/code/facemesh2scratch.js",
-     "image": "https://raw.githubusercontent.com/gaiawindwave90/gaias-gallery/main/public/extensions/thumbnail/facemesh2scratch.png",
+     "url": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/facemesh2scratch.js",
+     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/code/facemesh2scratch.js",
+     "image": "https://raw.githubusercontent.com/ddededodediamante/dde-ext-gallery/main/public/extensions/thumbnail/facemesh2scratch.png",
      "description": "Get human faces as meshes using a webcam.",
      "author": null,
      "author_link": null,
