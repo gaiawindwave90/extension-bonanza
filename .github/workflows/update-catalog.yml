@@ -1,4 +1,4 @@
-name: Обновление каталога
+name: Catalog update
 
 on:
   workflow_dispatch:
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Собрать каталог отдельно от базы репозитория
+      - name: Create a directory separate from the repository database
         run: |
           mkdir -p output
           python3 update.py
@@ -40,7 +40,7 @@ jobs:
         run: |
           python3 report_changes.py turbowarp_extensions.json output/turbowarp_extensions.json output/fetch-errors.json > output/changes.md
           cat output/changes.md >> "$GITHUB_STEP_SUMMARY"
-      - name: Сохранить результат и отчёт
+      - name: Save the result and report
         uses: actions/upload-artifact@v4
         with:
           name: catalog-update
@@ -64,19 +64,19 @@ jobs:
         with:
           name: catalog-update
           path: output
-      - name: Проверить и опубликовать изменения
+      - name: Review and publish changes
         shell: bash
         run: |
           set -euo pipefail
           changed=$(python3 validate_catalog.py . output)
           if [ "$changed" != true ]; then
-            echo 'Содержимое каталога не изменилось.' >> "$GITHUB_STEP_SUMMARY"
+            echo 'The contents of the directory have not changed.' >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           cp output/turbowarp_extensions.json output/extension_ids.json output/extensions.json .
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add turbowarp_extensions.json extension_ids.json extensions.json
-          git commit -m 'Обновить каталог расширений'
+          git commit -m 'Update the extensions catalog'
           git push origin "HEAD:${{ github.event.repository.default_branch }}"
-          echo 'Каталог обновлён в ветке по умолчанию.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'The catalog has been updated in the default branch.' >> "$GITHUB_STEP_SUMMARY"
